@@ -18,8 +18,7 @@ GitHub Actions doesn't publish releases until the name in `settings.gradle.kts` 
 - **Paper API**, with a generated `plugin.yml` (`bukkitPluginYaml` in `build.gradle.kts`)
 - **Lombok**, **StrokkCommands** and **AnnotationConfig**
 - **Shadow**, for shading dependencies
-- **Spotless** with [open-java-format](https://openjavaformat.dev/) and a license header, and **SpotBugs**. Both run
-  with every build.
+- **Spotless** with [open-java-format](https://openjavaformat.dev/) and a license header, checked in every build
 - **GitHub Actions**: builds every push and pull request, and releases every push to the default branch. Put
   `[ci skip]` in the commit message to skip that.
 

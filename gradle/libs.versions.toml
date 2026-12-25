@@ -11,9 +11,6 @@ resource-factory = "1.5.0"
 shadow = "9.6.1"
 spotless = "8.12.0"
 open-java-format = "21.2.0"
-spotbugs = "6.5.15"
-# Tools
-spotbugs-tool = "4.10.5"
 
 [libraries]
 paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
@@ -28,4 +25,3 @@ resource-factory = { id = "xyz.jpenilla.resource-factory-bukkit-convention", ver
 shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 open-java-format = { id = "dev.openjavaformat.java-format", version.ref = "open-java-format" }
-spotbugs = { id = "com.github.spotbugs", version.ref = "spotbugs" }

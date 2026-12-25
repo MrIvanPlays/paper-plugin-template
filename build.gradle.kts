@@ -1,6 +1,3 @@
-import com.github.spotbugs.snom.Confidence
-import com.github.spotbugs.snom.Effort
-
 plugins {
     id("java")
     alias(libs.plugins.run.paper)
@@ -8,7 +5,6 @@ plugins {
     alias(libs.plugins.shadow)
     alias(libs.plugins.spotless)
     alias(libs.plugins.open.java.format)
-    alias(libs.plugins.spotbugs)
 }
 
 group = "com.mrivanplays"
@@ -38,13 +34,6 @@ spotless {
         // The open-java-format plugin adds its formatter here by itself
         licenseHeaderFile("license-header.txt")
     }
-}
-
-spotbugs {
-    toolVersion = libs.versions.spotbugs.tool
-    effort = Effort.MAX
-    reportLevel = Confidence.LOW
-    excludeFilter = file("spotbugs-exclude.xml")
 }
 
 tasks {
