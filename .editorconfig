@@ -1,0 +1,34 @@
+# Java follows open-java-format (https://openjavaformat.dev/style/): 120 columns, 4 spaces per level
+# and 8 for a continued line.
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.java]
+max_line_length = 120
+# The ij_ settings are read by IntelliJ IDEA only, and win over its code style scheme
+ij_continuation_indent_size = 8
+ij_visual_guides = 120
+# open-java-format keeps comments as written, so IntelliJ shouldn't reflow them either
+ij_java_wrap_comments = false
+ij_java_doc_enable_formatting = false
+# All static imports in one block, then all other imports, never wildcards, as open-java-format sorts them
+ij_java_imports_layout = $*, |, *
+ij_java_class_count_to_use_import_on_demand = 999
+ij_java_names_count_to_use_import_on_demand = 999
+
+[*.{yml,yaml,json}]
+indent_size = 2
+
+[*.md]
+# Two trailing spaces are a line break in Markdown
+trim_trailing_whitespace = false
+
+[*.bat]
+end_of_line = crlf

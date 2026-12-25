@@ -1,0 +1,31 @@
+[versions]
+# Deps
+minecraft = "26.4.1"
+paper = "26.4.1.build.+"
+annotationconfig = "3.1.2"
+lombok = "1.18.48"
+commands = "2.3.3"
+# Plugins
+run-task = "3.1.0"
+resource-factory = "1.5.0"
+shadow = "9.6.1"
+spotless = "8.12.0"
+open-java-format = "21.2.0"
+spotbugs = "6.5.15"
+# Tools
+spotbugs-tool = "4.10.5"
+
+[libraries]
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+annotationconfig-yaml = { module = "com.mrivanplays:annotationconfig-yaml", version.ref = "annotationconfig" }
+lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+strokk-commands-annotations = { module = "net.strokkur.commands:annotations-paper", version.ref = "commands" }
+strokk-commands-processor = { module = "net.strokkur.commands:processor-paper", version.ref = "commands" }
+
+[plugins]
+run-paper = { id = "xyz.jpenilla.run-paper", version.ref = "run-task" }
+resource-factory = { id = "xyz.jpenilla.resource-factory-bukkit-convention", version.ref = "resource-factory" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
+open-java-format = { id = "dev.openjavaformat.java-format", version.ref = "open-java-format" }
+spotbugs = { id = "com.github.spotbugs", version.ref = "spotbugs" }
